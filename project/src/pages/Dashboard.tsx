@@ -35,7 +35,7 @@ const Dashboard: React.FC = () => {
         <div className="bg-gradient-to-r from-blue-500 to-purple-600 rounded-lg p-6 text-white">
           <div className="flex items-center justify-between">
             <div>
-              <h2 className="text-xl font-bold mb-2">Welcome to Your Budget Tracker!</h2>
+              <h2 className="text-xl font-bold mb-2">Welcome to MY Budget Tracker!</h2>
               <p className="text-blue-100 mb-4">
                 We've set up a starter budget of ₹50,000 with common categories. 
                 You can customize these amounts and add your first expense to get started.
